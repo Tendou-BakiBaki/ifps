@@ -2,7 +2,7 @@ services:
   db1:
     image: postgres:16-alpine
     environment:
-      - POSTGRES_PASSWORD=6767
+      - POSTGRES_PASSWORD=1234
       - POSTGRES_DB=ipfs
     volumes:
       - db1_data:/var/lib/postgresql/data
