@@ -11,7 +11,7 @@ from fastapi.responses import Response
 app = FastAPI(title="IPFS Node")
 
 CHUNK_SIZE = 1024
-DB_URL = os.getenv("DB_URL", "postgresql://postgres:6767@db1:5432/ipfs")
+DB_URL = os.getenv("DB_URL", "postgresql://postgres:1234@db1:5432/ipfs")
 PEER = os.getenv("IPFS_PEER", "")
 
 def get_db():
